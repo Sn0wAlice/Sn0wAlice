@@ -1,49 +1,57 @@
 ```
-> curl reg.cybersec/Sn0wAlice
-[...]                                                 
-         _____     _              _____         _     _               
-        |     |_ _| |_ ___ ___   | __  |___ ___|_|___| |_ ___ ___ _ _ 
-        |   --| | | . | -_|  _|  |    -| -_| . | |_ -|  _| -_|  _| | |
-        |_____|_  |___|___|_|    |__|__|___|_  |_|___|_| |___|_| |_  |
-              |___|                        |___|                 |___|
-                                                    
-                  >> Welcome to Sn0wAlice's Profile <<
+╔══════════════════════════════════════════════════════════════════╗
+║  > ssh sn0walice@github.com                                      ║
+║  > Last login: classified   |   Welcome back, Sorceress.         ║
+╚══════════════════════════════════════════════════════════════════╝
 ```
 
-## 👾 Whoami
+```bash
+┌──(sn0walice㉿github)-[~]
+└─$ whoami
 
-```
-name       : Sn0wAlice
-class      : Cybersecurity Sorceress 🧙‍♀️
-location   : France & Luxembourg
-alignment  : Blue Team (but I read the Red scrolls)
-motto      : “Observe. Detect. Understand. Disrupt.”
-```
-
-
-## 🛠️ Installed Modules
-
-```
-lang     : Rust, JS, python
-backend  : Actix Web, Flask, Node
-db       : ClickHouse, Mariadb, homemade
-tools    : ELK, YARA, Sigma, wireshark...
+  name      : Sn0wAlice
+  class     : Cybersecurity Sorceress 🧙‍♀️
+  location  : France & Luxembourg
+  alignment : Blue Team (but I read the Red scrolls)
+  motto     : "Observe. Detect. Understand. Disrupt."
 ```
 
-## 🛰️ Signal Detected
+```bash
+┌──(sn0walice㉿github)-[~]
+└─$ cat stack.conf
 
-```
-contact : contact[@]alice-snow.me
-domain  : https://alice-snow.me
-hub     : https://github.com/Sn0wAlice
-x       : https://x.com/sn0walice
+  [languages]   rust · javascript · python
+  [backend]     actix-web · flask · node.js
+  [databases]   clickhouse · mariadb · homemade
+  [security]    ELK · YARA · Sigma · Wireshark
 ```
 
-## 📡 Current Status
+```bash
+┌──(sn0walice㉿github)-[~/projects]
+└─$ whois mlab.sh
 
+  project   : mlab.sh
+  role      : founder
+  tagline   : "Investigate threats, not noise."
+
+  features  :
+    [+] IOC analysis          IPs, domains, hashes, URLs
+    [+] YARA matching         on submitted files
+    [+] Infra correlation     passive DNS & pivot
+    [+] Structured reports    MITRE ATT&CK mapping
+    [+] REST API              for workflow integration
+
+  url       : https://mlab.sh
 ```
-project   : CI/CD offensive research 
-mood      : 0xDEFENSE & 0xFAD
-defending : on
-drink     : redbull (pink)
+
+```bash
+┌──(sn0walice㉿github)-[~]
+└─$ nmap -sC sn0walice
+
+  web    : https://alice-snow.me
+  github : https://github.com/Sn0wAlice
+  x      : https://x.com/sn0walice
+  email  : contact[@]alice-snow.me
+
+  [*] All ports open. Come in.
 ```
